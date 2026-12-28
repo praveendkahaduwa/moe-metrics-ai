@@ -1,0 +1,15 @@
+# Python environment and temporary files
+.venv/
+__pycache__/
+.pytest_cache/
+
+# Secret keys
+.env
+
+# Company data
+data/
+*.csv
+*.xlsx
+
+# Real prices and costs
+config/months.yaml
