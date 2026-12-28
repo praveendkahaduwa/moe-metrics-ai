@@ -24,7 +24,7 @@ def bus_size(seats: int, rules: dict) -> str:
     """Return 'S', 'M' or 'L' for a bus."""
 
     
-    if seats <= rules["small_max_seats"]:
+    if seats < rules["small_max_seats"]:
         return "S"
     elif seats <= rules["medium_max_seats"]:
         return "M"
