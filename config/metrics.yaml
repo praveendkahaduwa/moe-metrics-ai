@@ -1,0 +1,14 @@
+# Business rules for the MOE and PVT metrics.
+# Change a limit here, never in the Python code.
+
+# Phase 1 trip cleaning: a trip outside these km limits
+# is replaced by the route median.
+trip_cleaning:
+  min_km: 1
+  max_km: 200
+
+# Bus size by number of seats (from the fleet list):
+# S = up to 23, M = 24 to 37, L = 38 or more.
+bus_size:
+  small_max_seats: 23
+  medium_max_seats: 37
